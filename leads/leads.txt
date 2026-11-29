@@ -55,3 +55,4 @@ S.No | Date & Time | Plan | Name | Phone | Email
 54 | 29-11-2026 12:34:51 | ₹9,999 full | solace | 8809815299 | solace@gmail.com
 55 | 29-11-2026 17:55:02 | ₹9,999 full | Solace | 8809815299 | solace@gmail.com
 56 | 29-11-2026 18:43:28 | ₹9,999 full | Jitendra | 9602900575 | jitendrakumarprajapat2008@gmail.com
+57 | 29-11-2026 18:55:31 | ₹9,999 full | Jitendra | 9602900575 | jitendrakumarprajapat2008@gmail.com
