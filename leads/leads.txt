@@ -53,3 +53,4 @@ S.No | Date & Time | Plan | Name | Phone | Email
 52 | 25-11-2026 16:56:18 | ₹9,999 full | Eee | 9122942236 | hhg@hhja.sj
 53 | 27-11-2026 01:14:48 | ₹9,999 full | Himanshu | 9654402961 | sonalika7838@gmail.com
 54 | 29-11-2026 12:34:51 | ₹9,999 full | solace | 8809815299 | solace@gmail.com
+55 | 29-11-2026 17:55:02 | ₹9,999 full | Solace | 8809815299 | solace@gmail.com
