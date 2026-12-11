@@ -58,3 +58,4 @@ S.No | Date & Time | Plan | Name | Phone | Email
 57 | 29-11-2026 18:55:31 | ₹9,999 full | Jitendra | 9602900575 | jitendrakumarprajapat2008@gmail.com
 58 | 29-11-2026 21:01:35 | ₹9,999 full | Priyanka | 8571934589 | m6680643@gmail.com
 59 | 09-12-2026 09:57:30 | ₹9,999 full | kiran malik | 9671659924 | v90911617@gmail.com
+60 | 11-12-2026 11:57:37 | ₹9,999 full | Mantararam Babasaheb Durgule | 8390496654 | durgulemantaram4522@gmail.com
