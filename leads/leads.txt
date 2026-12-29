@@ -62,3 +62,4 @@ S.No | Date & Time | Plan | Name | Phone | Email
 61 | 22-12-2026 21:22:37 | ₹9,999 full | Harsh Kumar | 9582753773 | harshhhhkumar09@gmail.com
 62 | 23-12-2026 02:16:16 | ₹9,999 full | Pradeep Kumar | 9027878670 | 70557758pradeep@gmail.com
 63 | 23-12-2026 14:47:02 | ₹9,999 full | Himanshu | 8102319905 | luckypandey821105@gmail.com
+64 | 29-12-2026 15:45:29 | ₹20,000 full | solace | 8809815299 | solace@gmail.com
